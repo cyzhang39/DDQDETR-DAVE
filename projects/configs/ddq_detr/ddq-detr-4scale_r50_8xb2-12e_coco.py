@@ -59,7 +59,7 @@ model = dict(
         offset=0.0,  # -0.5 for DeformDETR
         temperature=20),  # 10000 for DeformDETR
     bbox_head=dict(type='DDQDETRHead',
-                   num_classes=80,
+                   num_classes=8,
                    sync_cls_avg_factor=True,
                    loss_cls=dict(type='FocalLoss',
                                  use_sigmoid=True,
